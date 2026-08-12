@@ -1,0 +1,39 @@
+Classical Mechanics: Fundamentals of
+Motion
+1. Newton's Laws of Motion
+Newton's First Law states that an object at rest remains at rest, and an object in motion
+remains in motion at constant velocity unless acted upon by a net external force. This
+principle, also known as the law of inertia, establishes the relationship between forces and
+motion.
+Newton's Second Law provides the mathematical relationship between force, mass, and
+acceleration: F = ma. This equation is fundamental to classical mechanics and allows us to
+predict how objects will accelerate when subjected to known forces.
+Newton's Third Law states that for every action, there is an equal and opposite reaction.
+When object A exerts a force on object B, object B simultaneously exerts a force of equal
+magnitude and opposite direction on object A.
+2. Kinematics: Describing Motion
+Kinematics is the branch of mechanics that describes the motion of objects without
+considering the forces that cause this motion. The fundamental kinematic equations relate
+displacement (s), initial velocity (v0), acceleration (a), time (t), and final velocity (v).
+For motion with constant acceleration, we use: v = v0 + at and s = v0t + (1/2)at2. These
+equations allow us to solve problems involving objects moving with uniform acceleration, such
+as free fall under gravity.
+3. Energy and Work
+Work is defined as the product of force and displacement in the direction of the force. When a
+constant force F acts on an object moving a distance d in the direction of the force, the work
+done is W = Fd.
+Kinetic energy is the energy possessed by an object due to its motion, expressed as KE =
+(1/2)mv2. Potential energy is the energy stored in an object due to its position or configuration,
+with gravitational potential energy given by PE = mgh.
+The law of conservation of energy states that energy cannot be created or destroyed, only
+transformed from one form to another. In an isolated system, the total mechanical energy
+(kinetic plus potential) remains constant.
+4. Momentum and Collisions
+Momentum is defined as the product of an object's mass and velocity: p = mv. It is a vector
+quantity and is measured in kilogram-meters per second (kg⋅m/s).
+The impulse-momentum theorem states that the impulse (change in momentum) equals the
+change in force over time: ∆p = F∆t. This principle is crucial for understanding collisions and
+impacts.
+In an elastic collision, both momentum and kinetic energy are conserved. In an inelastic
+collision, momentum is conserved but kinetic energy is not, with some energy being
+transformed into heat, sound, and deformation.

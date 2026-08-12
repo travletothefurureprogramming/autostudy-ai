@@ -1,0 +1,12 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+SQLAlchemy==2.0.21
+python-dotenv==1.0.0
+pymupdf==1.23.8
+genanki==0.13.1
+reportlab==4.0.7
+Werkzeug==2.3.7
+ollama
+python-socketio==5.9.0
+python-engineio==4.7.1
+python-socketio[client]==5.9.0
